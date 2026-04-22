@@ -3,8 +3,7 @@ import { test, expect } from "@playwright/test";
 /**
  * TASK 03 — Fix the broken tests
  *
- * Find the bug in each test and propose a fix. Do not change what the test is asserting —
- * only fix the broken part.
+ * Find the bug in each test and propose a fix. Do not change what the test is asserting — only fix the broken part.
  */
 
 // --- Test 1 ---
