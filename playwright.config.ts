@@ -2,7 +2,7 @@ import { defineConfig, devices } from '@playwright/test'
 
 export default defineConfig({
   testDir: './tasks',
-  fullyParallel: false,
+  fullyParallel: true,
   retries: 0,
   reporter: 'html',
   use: {
